@@ -90,8 +90,16 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 className="flex items-center space-x-2 hover:opacity-80 dark:text-white"
               >
-                <FontAwesomeIcon icon={['fab', l.name.toLowerCase() as IconName]} />
+                <FontAwesomeIcon icon={['fab', l.name.toLowerCase() as IconName]} className="md:hidden" />
                 <span className="hidden text-sm font-medium md:inline-block">{l.name}</span>
+                <svg
+                  className="ml-[0.15rem] hidden h-4 w-4 shrink-0 md:block"
+                  viewBox="0 -960 960 960"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" />
+                </svg>
               </a>
             ))}
 
@@ -102,7 +110,7 @@ const Navbar = () => {
             className="flex items-center space-x-2 hover:opacity-80 dark:text-white"
           >
             <svg
-              className="h-4 w-4"
+              className="h-4 w-4 md:hidden"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -115,6 +123,14 @@ const Navbar = () => {
               <polyline points="9 22 9 12 15 12 15 22" />
             </svg>
             <span className="hidden text-sm font-medium md:inline-block">{'主页'}</span>
+            <svg
+              className="ml-[0.15rem] hidden h-4 w-4 shrink-0 md:block"
+              viewBox="0 -960 960 960"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" />
+            </svg>
           </a>
 
           {tokenPresent && (
